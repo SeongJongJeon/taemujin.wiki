@@ -1,4 +1,4 @@
-## Requred
+## Pre Requred
 * Install docker
 * Install Java8+
 
