@@ -7,7 +7,9 @@
 $ document/init/init.sh
 
 ### build
-$ ./gradlew -Penv=local -x test
+$ ./gradlew -Penv=local -x test clean build
 
 ## Run
-$ java web/web-top/build/lib/
+$ java -jar web/web-top/build/libs/app.jar
+
+https://localhost:8443
